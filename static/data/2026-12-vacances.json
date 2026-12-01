@@ -3,11 +3,11 @@
   "month": "2026-12",
   "title": "Vacances de Noël",
   "source": {
-    "pdfUrl": "https://www.talence.fr/wp-content/uploads/2026/10/12-MENUS-WEB-NOEL-2026.pdf",
-    "pdfSha256": "7fcb0215a5338ce1c55b820008fe9febf832645fa09ca0a276f3817610f6f6ef",
-    "updatedLabel": "Menus mis à jour le 12 octobre 2026",
-    "updatedAt": "2026-10-12",
-    "fetchedAt": "2026-10-17T20:33:53Z",
+    "pdfUrl": "https://www.talence.fr/wp-content/uploads/2026/11/12-MENUS-WEB-NOEL-2026.pdf",
+    "pdfSha256": "9372be979d922d2c63e1cf1d60c1a128722ad694d580ea2e4c2eb5d0cd78ef8c",
+    "updatedLabel": "Menus mis à jour le 30 novembre 2026",
+    "updatedAt": "2026-11-30",
+    "fetchedAt": "2026-12-01T23:06:32Z",
     "producerVersion": "extract-menu-pdf/1"
   },
   "allergenLegend": {
@@ -80,7 +80,12 @@
         { "slot": "plat", "label": "Poulet fermier au jus", "allergens": [9], "flags": [] },
         { "slot": "accompagnement", "label": "Brocolis", "allergens": [9], "flags": ["bio"] },
         { "slot": "laitage", "label": "Yaourt aromatisé", "allergens": [7], "flags": ["bio"] },
-        { "slot": "dessert", "label": "Dessert maison", "allergens": [1, 3, 7, 8], "flags": [] },
+        {
+          "slot": "dessert",
+          "label": "Éclair au chocolat",
+          "allergens": [1, 3, 7, 8],
+          "flags": []
+        },
         { "slot": "gouter", "label": "Goûter", "allergens": [1, 3, 7, 8], "flags": [] }
       ]
     },
@@ -108,7 +113,12 @@
           "allergens": [7],
           "flags": ["bio"]
         },
-        { "slot": "dessert", "label": "Dessert maison", "allergens": [1, 3, 7, 8], "flags": [] },
+        {
+          "slot": "dessert",
+          "label": "Clafouti coco ananas",
+          "allergens": [1, 3, 7, 8],
+          "flags": []
+        },
         { "slot": "gouter", "label": "Goûter", "allergens": [1, 3, 7, 8], "flags": [] }
       ]
     },
@@ -150,7 +160,7 @@
           "flags": []
         },
         { "slot": "plat", "label": "Tarte méridionale", "allergens": [1, 3, 7], "flags": [] },
-        { "slot": "dessert", "label": "Dessert maison", "allergens": [1, 3, 7, 8], "flags": [] },
+        { "slot": "dessert", "label": "Gâteau au yaourt", "allergens": [1, 3, 7, 8], "flags": [] },
         { "slot": "gouter", "label": "Goûter", "allergens": [1, 3, 7, 8], "flags": [] }
       ]
     },
@@ -192,7 +202,12 @@
         },
         { "slot": "plat", "label": "Pâtes bolognaise", "allergens": [1, 7], "flags": ["bio"] },
         { "slot": "laitage", "label": "Fromage", "allergens": [7], "flags": ["bio"] },
-        { "slot": "dessert", "label": "Dessert maison", "allergens": [1, 3, 7, 8], "flags": [] },
+        {
+          "slot": "dessert",
+          "label": "Gâteau poire chocolat",
+          "allergens": [1, 3, 7, 8],
+          "flags": []
+        },
         { "slot": "gouter", "label": "Goûter", "allergens": [1, 3, 7, 8], "flags": [] }
       ]
     },
