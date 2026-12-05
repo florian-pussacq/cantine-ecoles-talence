@@ -399,7 +399,8 @@ def extract_strike_cells(page) -> list[tuple[str, str, list[Line], float, float]
 # L'intitulé d'un menu de vacances, en capitales dans l'en-tête : « VACANCES DE
 # TOUSSAINT ». En capitales seulement : la prose du « ZOOM SUR » dit parfois
 # « avant les vacances », et ce n'est pas un intitulé (menus-vacances, D3).
-VACATION_RE = re.compile(r"VACANCES DE ([A-ZÉÈÊËÀÂÎÏÔÛÙÇ]+)")
+# L'élision compte : « VACANCES D'HIVER » (février 2027) ne s'écrit pas « DE ».
+VACATION_RE = re.compile(r"VACANCES (?:DE |D['’])([A-ZÉÈÊËÀÂÎÏÔÛÙÇ]+)")
 
 # L'export perd les accents des capitales, comme il perd les ligatures. On ne
 # rétablit que les périodes connues ; une inconnue passe en casse de phrase.
@@ -419,7 +420,9 @@ def find_vacation_title(page) -> str | None:
     if not match:
         return None
     word = match.group(1)
-    return f"Vacances de {VACATION_NAMES.get(word, word.capitalize())}"
+    name = VACATION_NAMES.get(word, word.capitalize())
+    particle = "d'" if name[0].lower() in "aeiouyéèêâîôûh" else "de "
+    return f"Vacances {particle}{name}"
 
 
 def find_updated(page) -> tuple[str | None, str | None]:
