@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 1,
+  "month": "2027-02",
+  "title": "Vacances d'hiver",
+  "source": {
+    "pdfUrl": "https://www.talence.fr/wp-content/uploads/2026/12/02-02-MENUS-WEB-HIVER-2027.pdf",
+    "pdfSha256": "2df8c3a66127e92696238f418b9f7ea0073dd84173061a8cefb89b9be0fd669b",
+    "updatedLabel": "Menus mis à jour le 30 novembre 2026",
+    "updatedAt": "2026-11-30",
+    "fetchedAt": "2026-12-05T13:04:55Z",
+    "producerVersion": "extract-menu-pdf/1"
+  },
+  "allergenLegend": {
+    "1": "Gluten (blé, seigle, orge, avoine, épeautre, kamut)",
+    "2": "Crustacés",
+    "3": "Œufs",
+    "4": "Poisson",
+    "5": "Arachides",
+    "6": "Soja",
+    "7": "Lait",
+    "8": "Fruits à coques (amandes, noisettes, noix, pistaches)",
+    "9": "Céleri",
+    "10": "Moutarde",
+    "11": "Graines de sésame",
+    "12": "Anhydride sulfureux et sulfites",
+    "13": "Lupin",
+    "14": "Mollusques"
+  },
+  "days": [
+    {
+      "date": "2027-02-15",
+      "kind": "school",
+      "confidence": "high",
+      "courses": [
+        { "slot": "pain", "label": "Pain", "allergens": [1], "flags": ["bio"] },
+        {
+          "slot": "entree",
+          "label": "Salade de maïs",
+          "allergens": [3, 7, 10, 12],
+          "flags": ["bio"]
+        },
+        { "slot": "plat", "label": "Nuggets de volaille", "allergens": [1, 3, 7], "flags": [] },
+        { "slot": "accompagnement", "label": "Brocolis", "allergens": [9], "flags": ["bio"] },
+        { "slot": "laitage", "label": "Yaourt aromatisé", "allergens": [7], "flags": ["bio"] },
+        { "slot": "dessert", "label": "Fruit de saison", "allergens": [], "flags": ["bio"] },
+        { "slot": "gouter", "label": "Goûter", "allergens": [1, 3, 7, 8], "flags": [] }
+      ]
+    },
+    {
+      "date": "2027-02-16",
+      "kind": "school",
+      "confidence": "high",
+      "courses": [
+        { "slot": "pain", "label": "Pain", "allergens": [1], "flags": ["bio"] },
+        {
+          "slot": "entree",
+          "label": "Macédoine vinaigrette",
+          "allergens": [10, 12],
+          "flags": ["bio"]
+        },
+        { "slot": "plat", "label": "Boulettes soja tomate", "allergens": [6], "flags": [] },
+        { "slot": "accompagnement", "label": "Blé", "allergens": [1], "flags": ["bio"] },
+        { "slot": "laitage", "label": "Fromage", "allergens": [7], "flags": ["bio"] },
+        { "slot": "dessert", "label": "Fruit de saison", "allergens": [], "flags": ["bio"] },
+        { "slot": "gouter", "label": "Goûter", "allergens": [1, 3, 7, 8], "flags": [] }
+      ]
+    },
+    {
+      "date": "2027-02-17",
+      "kind": "school",
+      "confidence": "high",
+      "courses": [
+        { "slot": "pain", "label": "Pain", "allergens": [1], "flags": ["bio"] },
+        { "slot": "entree", "label": "Crêpe aux champignons", "allergens": [1, 3, 7], "flags": [] },
+        { "slot": "plat", "label": "Saucisse de volaille", "allergens": [1, 7, 9], "flags": [] },
+        {
+          "slot": "accompagnement",
+          "label": "Purée de courges",
+          "allergens": [1, 7, 9, 13],
+          "flags": ["bio"]
+        },
+        { "slot": "laitage", "label": "Petit Suisse", "allergens": [7], "flags": ["bio"] },
+        { "slot": "dessert", "label": "Dessert maison", "allergens": [1, 3, 7, 8], "flags": [] },
+        { "slot": "gouter", "label": "Goûter", "allergens": [1, 3, 7, 8], "flags": [] }
+      ]
+    },
+    {
+      "date": "2027-02-18",
+      "kind": "school",
+      "confidence": "high",
+      "courses": [
+        { "slot": "pain", "label": "Pain", "allergens": [1], "flags": ["bio"] },
+        { "slot": "entree", "label": "Salade grecque", "allergens": [7, 10, 12], "flags": ["bio"] },
+        { "slot": "plat", "label": "Tajine de mouton", "allergens": [8, 12], "flags": [] },
+        { "slot": "accompagnement", "label": "Semoule", "allergens": [1], "flags": ["bio"] },
+        { "slot": "dessert", "label": "Compote pomme banane", "allergens": [], "flags": ["bio"] },
+        { "slot": "gouter", "label": "Goûter", "allergens": [1, 3, 7, 8], "flags": [] }
+      ]
+    },
+    {
+      "date": "2027-02-19",
+      "kind": "school",
+      "confidence": "high",
+      "courses": [
+        { "slot": "pain", "label": "Pain", "allergens": [1], "flags": ["bio"] },
+        {
+          "slot": "entree",
+          "label": "Céleri rémoulade",
+          "allergens": [3, 7, 9, 10],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "plat",
+          "label": "Dos de colin aux épices",
+          "allergens": [2, 4, 12],
+          "flags": []
+        },
+        {
+          "slot": "accompagnement",
+          "label": "Gratin d'épinards à la crème",
+          "allergens": [1, 7],
+          "flags": ["bio"]
+        },
+        { "slot": "laitage", "label": "Fromage", "allergens": [7], "flags": ["bio"] },
+        {
+          "slot": "dessert",
+          "label": "Cheesecake speculoos fruits rouges",
+          "allergens": [1, 3, 7],
+          "flags": []
+        },
+        { "slot": "gouter", "label": "Goûter", "allergens": [1, 3, 7, 8], "flags": [] }
+      ]
+    },
+    {
+      "date": "2027-02-22",
+      "kind": "school",
+      "confidence": "high",
+      "courses": [
+        { "slot": "pain", "label": "Pain", "allergens": [1], "flags": ["bio"] },
+        {
+          "slot": "entree",
+          "label": "Salade de crudités",
+          "allergens": [7, 10, 12],
+          "flags": ["bio"]
+        },
+        { "slot": "plat", "label": "Blanc de poulet au jus", "allergens": [7, 9, 12], "flags": [] },
+        { "slot": "accompagnement", "label": "Lentilles", "allergens": [9, 12], "flags": ["bio"] },
+        { "slot": "laitage", "label": "Fromage", "allergens": [7], "flags": ["bio"] },
+        { "slot": "dessert", "label": "Cocktail de fruits", "allergens": [], "flags": [] },
+        { "slot": "gouter", "label": "Goûter", "allergens": [1, 3, 7, 8], "flags": [] }
+      ]
+    },
+    {
+      "date": "2027-02-23",
+      "kind": "school",
+      "confidence": "high",
+      "courses": [
+        { "slot": "pain", "label": "Pain", "allergens": [1], "flags": ["bio"] },
+        { "slot": "entree", "label": "Mâche et fromage", "allergens": [7, 10, 12], "flags": [] },
+        {
+          "slot": "plat",
+          "label": "Poêlée de légumineuses",
+          "allergens": [6, 9],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "accompagnement",
+          "label": "Purée de panais",
+          "allergens": [1, 7],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "dessert",
+          "label": "Financiers aux amandes",
+          "allergens": [1, 3, 7, 8],
+          "flags": []
+        },
+        { "slot": "gouter", "label": "Goûter", "allergens": [1, 3, 7, 8], "flags": [] }
+      ]
+    },
+    {
+      "date": "2027-02-24",
+      "kind": "school",
+      "confidence": "high",
+      "courses": [
+        { "slot": "pain", "label": "Pain", "allergens": [1], "flags": ["bio"] },
+        { "slot": "entree", "label": "Salade de riz", "allergens": [1, 10, 12], "flags": ["bio"] },
+        {
+          "slot": "plat",
+          "label": "Sauté de bœuf sauce aigre douce",
+          "allergens": [1, 6, 10, 12],
+          "flags": []
+        },
+        {
+          "slot": "accompagnement",
+          "label": "Carottes persillées",
+          "allergens": [9],
+          "flags": ["bio"]
+        },
+        { "slot": "laitage", "label": "Fromage blanc au miel", "allergens": [7], "flags": ["bio"] },
+        { "slot": "dessert", "label": "Fruit de saison", "allergens": [], "flags": ["bio"] },
+        { "slot": "gouter", "label": "Goûter", "allergens": [1, 3, 7, 8], "flags": [] }
+      ]
+    },
+    {
+      "date": "2027-02-25",
+      "kind": "school",
+      "theme": "Les agrumes, c’est du pep’s dans l’assiette !",
+      "note": "Oranges, clémentines, citrons, pamplemousses… Les agrumes débarquent en force pour égayer l’hiver ! Pleins de vitamine C, ils aident à booster nos défenses naturelles. En jus (avec la pulpe), en dessert ou même dans des plats salés, ils apportent fraîcheur et énergie. Un vrai coup de soleil dans l’assiette !",
+      "confidence": "high",
+      "courses": [
+        { "slot": "pain", "label": "Pain", "allergens": [1], "flags": ["bio"] },
+        {
+          "slot": "entree",
+          "label": "Duo de choux aux agrumes",
+          "allergens": [10, 12],
+          "flags": ["bio"]
+        },
+        { "slot": "plat", "label": "Rôti de dinde", "allergens": [9], "flags": [] },
+        { "slot": "accompagnement", "label": "Crispy Cubes", "allergens": [1], "flags": [] },
+        { "slot": "laitage", "label": "Fromage", "allergens": [7], "flags": ["bio"] },
+        { "slot": "dessert", "label": "Crème renversée", "allergens": [1, 6, 7, 8], "flags": [] },
+        { "slot": "gouter", "label": "Goûter", "allergens": [1, 3, 7, 8], "flags": [] }
+      ]
+    },
+    {
+      "date": "2027-02-26",
+      "kind": "school",
+      "confidence": "high",
+      "courses": [
+        { "slot": "pain", "label": "Pain", "allergens": [1], "flags": ["bio"] },
+        { "slot": "entree", "label": "Potage de légumes", "allergens": [7, 9], "flags": ["bio"] },
+        {
+          "slot": "plat",
+          "label": "Blanquette de la mer",
+          "allergens": [2, 3, 4, 7, 10, 14],
+          "flags": []
+        },
+        { "slot": "accompagnement", "label": "Pâtes", "allergens": [1], "flags": ["bio"] },
+        { "slot": "laitage", "label": "Fromage", "allergens": [7], "flags": ["bio"] },
+        { "slot": "dessert", "label": "Fruit de saison", "allergens": [], "flags": ["bio"] },
+        { "slot": "gouter", "label": "Goûter", "allergens": [1, 3, 7, 8], "flags": [] }
+      ]
+    }
+  ]
+}

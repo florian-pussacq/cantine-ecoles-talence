@@ -1,0 +1,964 @@
+{
+  "schemaVersion": 1,
+  "month": "2027-03",
+  "source": {
+    "pdfUrl": "https://www.talence.fr/wp-content/uploads/2026/12/03-MENUS-WEB-MARS-2027.pdf",
+    "pdfSha256": "615824a7cd7e7597d4de2d0718ae4908bff110d8af4744df121bd042a253c010",
+    "updatedLabel": "Menus mis à jour le 30 novembre 2026",
+    "updatedAt": "2026-11-30",
+    "fetchedAt": "2026-12-05T13:03:58Z",
+    "producerVersion": "extract-menu-pdf/1"
+  },
+  "allergenLegend": {
+    "1": "Gluten (blé, seigle, orge, avoine, épeautre, kamut)",
+    "2": "Crustacés",
+    "3": "Œufs",
+    "4": "Poisson",
+    "5": "Arachides",
+    "6": "Soja",
+    "7": "Lait",
+    "8": "Fruits à coques (amandes, noisettes, noix, pistaches)",
+    "9": "Céleri",
+    "10": "Moutarde",
+    "11": "Graines de sésame",
+    "12": "Anhydride sulfureux et sulfites",
+    "13": "Lupin",
+    "14": "Mollusques"
+  },
+  "days": [
+    {
+      "date": "2027-03-01",
+      "kind": "school",
+      "confidence": "high",
+      "courses": [
+        {
+          "slot": "pain",
+          "label": "Pain",
+          "allergens": [1],
+          "flags": ["label-rouge"]
+        },
+        {
+          "slot": "entree",
+          "label": "Radis beurre",
+          "allergens": [7],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "plat",
+          "label": "Saucisse de volaille",
+          "allergens": [1, 7, 9],
+          "flags": []
+        },
+        {
+          "slot": "accompagnement",
+          "label": "Haricots blancs à la tomate",
+          "allergens": [9, 13],
+          "flags": []
+        },
+        {
+          "slot": "laitage",
+          "label": "Fromage",
+          "allergens": [7],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "dessert",
+          "label": "Compote",
+          "allergens": [],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "gouter",
+          "label": "Pain + Confiture",
+          "allergens": [1],
+          "flags": []
+        }
+      ]
+    },
+    {
+      "date": "2027-03-02",
+      "kind": "school",
+      "confidence": "high",
+      "courses": [
+        {
+          "slot": "pain",
+          "label": "Pain",
+          "allergens": [1],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "entree",
+          "label": "Salade façon piémontaise",
+          "allergens": [1, 3, 10],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "plat",
+          "label": "Boulettes de lentilles",
+          "allergens": [1],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "accompagnement",
+          "label": "Poêlée de légumes",
+          "allergens": [1, 9],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "laitage",
+          "label": "Fromage blanc nature",
+          "allergens": [7],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "dessert",
+          "label": "Fruit de saison",
+          "allergens": [],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "gouter",
+          "label": "Boudoir + Pâte de fruit",
+          "allergens": [1, 3, 7, 8],
+          "flags": []
+        }
+      ]
+    },
+    {
+      "date": "2027-03-03",
+      "kind": "school",
+      "confidence": "high",
+      "courses": [
+        {
+          "slot": "pain",
+          "label": "Pain",
+          "allergens": [1],
+          "flags": ["label-rouge"]
+        },
+        {
+          "slot": "entree",
+          "label": "Salade poire gorgonzola",
+          "allergens": [7, 10, 12],
+          "flags": []
+        },
+        {
+          "slot": "plat",
+          "label": "Sauté de porc à l'ananas*",
+          "allergens": [9, 12],
+          "flags": []
+        },
+        {
+          "slot": "accompagnement",
+          "label": "Riz",
+          "allergens": [],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "dessert",
+          "label": "Clafouti aux fruits",
+          "allergens": [1, 3, 7],
+          "flags": []
+        },
+        {
+          "slot": "gouter",
+          "label": "Goûter",
+          "allergens": [1, 3, 7, 8],
+          "flags": []
+        }
+      ]
+    },
+    {
+      "date": "2027-03-04",
+      "kind": "school",
+      "confidence": "high",
+      "courses": [
+        {
+          "slot": "pain",
+          "label": "Pain",
+          "allergens": [1],
+          "flags": ["label-rouge"]
+        },
+        {
+          "slot": "entree",
+          "label": "Houmous de pois chiche et toast",
+          "allergens": [1, 7, 11],
+          "flags": []
+        },
+        {
+          "slot": "plat",
+          "label": "Rôti de bœuf",
+          "allergens": [12],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "accompagnement",
+          "label": "Gratin d'épinards",
+          "allergens": [1, 7],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "laitage",
+          "label": "Fromage",
+          "allergens": [7],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "dessert",
+          "label": "Fruit de saison",
+          "allergens": [],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "gouter",
+          "label": "Pain + Flan caramel",
+          "allergens": [1, 7],
+          "flags": []
+        }
+      ]
+    },
+    {
+      "date": "2027-03-05",
+      "kind": "school",
+      "confidence": "high",
+      "courses": [
+        {
+          "slot": "pain",
+          "label": "Pain",
+          "allergens": [1],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "entree",
+          "label": "Champignons à la crème",
+          "allergens": [7],
+          "flags": []
+        },
+        {
+          "slot": "plat",
+          "label": "Filet de colin meunière",
+          "allergens": [1, 4],
+          "flags": []
+        },
+        {
+          "slot": "accompagnement",
+          "label": "Chou Romanesco à l'asiatique",
+          "allergens": [1, 6, 9, 10, 12],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "laitage",
+          "label": "Yaourt à boire",
+          "allergens": [7],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "dessert",
+          "label": "Paris Brest",
+          "allergens": [1, 3, 7, 8],
+          "flags": []
+        },
+        {
+          "slot": "gouter",
+          "label": "Biscuit Bio + Fruit Bio",
+          "allergens": [1, 3, 7, 8],
+          "flags": []
+        }
+      ]
+    },
+    {
+      "date": "2027-03-08",
+      "kind": "school",
+      "confidence": "high",
+      "courses": [
+        {
+          "slot": "pain",
+          "label": "Pain",
+          "allergens": [1],
+          "flags": ["label-rouge"]
+        },
+        {
+          "slot": "entree",
+          "label": "Taboulé d'hiver",
+          "allergens": [1, 9, 10, 12],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "plat",
+          "label": "Boulettes de bœuf sauce tex mex",
+          "allergens": [9],
+          "flags": []
+        },
+        {
+          "slot": "accompagnement",
+          "label": "Blé",
+          "allergens": [1],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "laitage",
+          "label": "Fromage",
+          "allergens": [7],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "dessert",
+          "label": "Fruit de saison",
+          "allergens": [],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "gouter",
+          "label": "Barre marbrée",
+          "allergens": [1, 3, 7, 8],
+          "flags": []
+        }
+      ]
+    },
+    {
+      "date": "2027-03-09",
+      "kind": "school",
+      "confidence": "high",
+      "courses": [
+        {
+          "slot": "pain",
+          "label": "Pain",
+          "allergens": [1],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "entree",
+          "label": "Chou rouge vinaigrette",
+          "allergens": [10, 12],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "plat",
+          "label": "Soufflé au fromage",
+          "allergens": [1, 3, 7],
+          "flags": []
+        },
+        {
+          "slot": "accompagnement",
+          "label": "Printanière de légumes",
+          "allergens": [1, 9, 13],
+          "flags": []
+        },
+        {
+          "slot": "laitage",
+          "label": "Mousse au chocolat",
+          "allergens": [3, 7],
+          "flags": []
+        },
+        {
+          "slot": "dessert",
+          "label": "Biscuit",
+          "allergens": [1, 3, 7, 8],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "gouter",
+          "label": "Pain + crème de marron",
+          "allergens": [1],
+          "flags": []
+        }
+      ]
+    },
+    {
+      "date": "2027-03-10",
+      "kind": "school",
+      "confidence": "high",
+      "courses": [
+        {
+          "slot": "pain",
+          "label": "Pain",
+          "allergens": [1],
+          "flags": ["label-rouge"]
+        },
+        {
+          "slot": "entree",
+          "label": "Tomate mozzarella",
+          "allergens": [7, 10, 12],
+          "flags": []
+        },
+        {
+          "slot": "plat",
+          "label": "Navarrin d'agneau",
+          "allergens": [9, 12],
+          "flags": []
+        },
+        {
+          "slot": "accompagnement",
+          "label": "Pommes röstis",
+          "allergens": [],
+          "flags": []
+        },
+        {
+          "slot": "dessert",
+          "label": "Cocktail de fruits",
+          "allergens": [],
+          "flags": []
+        },
+        {
+          "slot": "gouter",
+          "label": "Goûter",
+          "allergens": [1, 3, 7, 8],
+          "flags": []
+        }
+      ]
+    },
+    {
+      "date": "2027-03-11",
+      "kind": "school",
+      "confidence": "high",
+      "courses": [
+        {
+          "slot": "pain",
+          "label": "Pain",
+          "allergens": [1],
+          "flags": ["label-rouge"]
+        },
+        {
+          "slot": "entree",
+          "label": "Surimi mayonnaise",
+          "allergens": [2, 3, 4, 7, 9, 10, 14],
+          "flags": []
+        },
+        {
+          "slot": "plat",
+          "label": "Gratin de pâtes à la dinde",
+          "allergens": [1, 7, 12],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "laitage",
+          "label": "Yaourt nature",
+          "allergens": [7],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "dessert",
+          "label": "Fruit de saison",
+          "allergens": [],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "gouter",
+          "label": "Pain + Berlingot",
+          "allergens": [1],
+          "flags": []
+        }
+      ]
+    },
+    {
+      "date": "2027-03-12",
+      "kind": "school",
+      "confidence": "high",
+      "courses": [
+        {
+          "slot": "pain",
+          "label": "Pain",
+          "allergens": [1],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "entree",
+          "label": "Carottes râpées aux raisins secs",
+          "allergens": [10, 12],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "plat",
+          "label": "Dos de colin à l'espagnole",
+          "allergens": [1, 4, 7],
+          "flags": []
+        },
+        {
+          "slot": "accompagnement",
+          "label": "Petits pois",
+          "allergens": [9],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "laitage",
+          "label": "Fromage",
+          "allergens": [7],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "dessert",
+          "label": "Tarte aux pommes",
+          "allergens": [1, 3, 7, 8],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "gouter",
+          "label": "Pain au lait + Lingotin",
+          "allergens": [1, 3, 7, 8],
+          "flags": []
+        }
+      ]
+    },
+    {
+      "date": "2027-03-15",
+      "kind": "school",
+      "confidence": "high",
+      "courses": [
+        {
+          "slot": "pain",
+          "label": "Pain",
+          "allergens": [1],
+          "flags": ["label-rouge"]
+        },
+        {
+          "slot": "entree",
+          "label": "Coupelle de volaille",
+          "allergens": [3, 7],
+          "flags": []
+        },
+        {
+          "slot": "plat",
+          "label": "Paupiette de veau au jus",
+          "allergens": [1, 6, 9],
+          "flags": []
+        },
+        {
+          "slot": "accompagnement",
+          "label": "Haricots beurre persillés",
+          "allergens": [],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "laitage",
+          "label": "Fromage",
+          "allergens": [7],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "dessert",
+          "label": "Fruit",
+          "allergens": [],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "gouter",
+          "label": "Pain + Yaourt aromatisé Bio",
+          "allergens": [1, 7],
+          "flags": []
+        }
+      ]
+    },
+    {
+      "date": "2027-03-16",
+      "kind": "school",
+      "confidence": "high",
+      "courses": [
+        {
+          "slot": "pain",
+          "label": "Pain",
+          "allergens": [1],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "entree",
+          "label": "Céleri à la mangue",
+          "allergens": [9, 10, 12],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "plat",
+          "label": "Nuggets végétal",
+          "allergens": [1, 3, 6, 8],
+          "flags": []
+        },
+        {
+          "slot": "accompagnement",
+          "label": "Lentilles",
+          "allergens": [9, 12],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "laitage",
+          "label": "Fromage",
+          "allergens": [7],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "dessert",
+          "label": "Ananas au sirop",
+          "allergens": [],
+          "flags": []
+        },
+        {
+          "slot": "gouter",
+          "label": "Barre de céréales",
+          "allergens": [1, 3, 7, 8],
+          "flags": []
+        }
+      ]
+    },
+    {
+      "date": "2027-03-17",
+      "kind": "school",
+      "confidence": "high",
+      "courses": [
+        {
+          "slot": "pain",
+          "label": "Pain",
+          "allergens": [1],
+          "flags": ["label-rouge"]
+        },
+        {
+          "slot": "entree",
+          "label": "Crêpe aux champignons",
+          "allergens": [1, 3, 7],
+          "flags": []
+        },
+        {
+          "slot": "plat",
+          "label": "Colombo de veau",
+          "allergens": [9],
+          "flags": []
+        },
+        {
+          "slot": "accompagnement",
+          "label": "Purée de courges",
+          "allergens": [1, 7, 9, 13],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "laitage",
+          "label": "Crème vanille",
+          "allergens": [7],
+          "flags": []
+        },
+        {
+          "slot": "dessert",
+          "label": "Fruit de saison",
+          "allergens": [],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "gouter",
+          "label": "Goûter",
+          "allergens": [1, 3, 7, 8],
+          "flags": []
+        }
+      ]
+    },
+    {
+      "date": "2027-03-18",
+      "kind": "school",
+      "theme": "Hulk VS Green Lantern",
+      "note": "100 % énergie verte aujourd’hui ! Guacamole onctueux, tacos généreux et dessert gourmand aux notes d’amande… Un menu qui met les légumes et les bonnes saveurs venues d'ailleurs à l’honneur pour faire le plein de vitalité... sans devenir comme Hulk !",
+      "confidence": "high",
+      "courses": [
+        {
+          "slot": "pain",
+          "label": "Pain Du Mois / Coco",
+          "allergens": [1],
+          "flags": []
+        },
+        {
+          "slot": "entree",
+          "label": "Guacamole du Lantern Corps",
+          "allergens": [7, 12],
+          "flags": []
+        },
+        {
+          "slot": "plat",
+          "label": "Tacos du Professeur Hulk",
+          "allergens": [1, 9, 12],
+          "flags": []
+        },
+        {
+          "slot": "laitage",
+          "label": "Fromage",
+          "allergens": [7],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "dessert",
+          "label": "Financier aux rayons Gamma",
+          "allergens": [1, 3, 7, 8],
+          "flags": []
+        },
+        {
+          "slot": "gouter",
+          "label": "Biscuit pistache + Kiwi Bio",
+          "allergens": [1, 3, 7, 8],
+          "flags": []
+        }
+      ]
+    },
+    {
+      "date": "2027-03-19",
+      "kind": "school",
+      "confidence": "high",
+      "courses": [
+        {
+          "slot": "pain",
+          "label": "Pain",
+          "allergens": [1],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "entree",
+          "label": "Salade de crudités",
+          "allergens": [7, 10, 12],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "plat",
+          "label": "Filet de poisson à la provençale",
+          "allergens": [1, 2, 3, 4, 9],
+          "flags": []
+        },
+        {
+          "slot": "accompagnement",
+          "label": "Duo carottes et navets",
+          "allergens": [9],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "dessert",
+          "label": "Barre bretonne",
+          "allergens": [1, 3, 7, 8],
+          "flags": []
+        },
+        {
+          "slot": "gouter",
+          "label": "Pain + Compote Bio",
+          "allergens": [1],
+          "flags": []
+        }
+      ]
+    },
+    {
+      "date": "2027-03-22",
+      "kind": "school",
+      "confidence": "high",
+      "courses": [
+        {
+          "slot": "pain",
+          "label": "Pain",
+          "allergens": [1],
+          "flags": ["label-rouge"]
+        },
+        {
+          "slot": "entree",
+          "label": "Chou chinois vinaigrette",
+          "allergens": [10, 12],
+          "flags": []
+        },
+        {
+          "slot": "plat",
+          "label": "Haut de cuisse de poulet",
+          "allergens": [9],
+          "flags": []
+        },
+        {
+          "slot": "accompagnement",
+          "label": "Semoule",
+          "allergens": [1],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "laitage",
+          "label": "Petit suisse",
+          "allergens": [7],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "dessert",
+          "label": "Compote",
+          "allergens": [],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "gouter",
+          "label": "Pain + Tablette de chocolat",
+          "allergens": [1, 3, 7, 8],
+          "flags": []
+        }
+      ]
+    },
+    {
+      "date": "2027-03-23",
+      "kind": "school",
+      "confidence": "high",
+      "courses": [
+        {
+          "slot": "pain",
+          "label": "Pain",
+          "allergens": [1],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "entree",
+          "label": "Salade de perles",
+          "allergens": [1, 3, 7, 10, 12],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "plat",
+          "label": "Œufs à la Florentine",
+          "allergens": [1, 3, 7],
+          "flags": []
+        },
+        {
+          "slot": "accompagnement",
+          "label": "Épinards",
+          "allergens": [7],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "laitage",
+          "label": "Fromage",
+          "allergens": [7],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "dessert",
+          "label": "Fruit de saison",
+          "allergens": [],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "gouter",
+          "label": "Biscuit Bio + Yaourt à boire Bio",
+          "allergens": [1, 3, 7, 8],
+          "flags": []
+        }
+      ]
+    },
+    {
+      "date": "2027-03-24",
+      "kind": "school",
+      "confidence": "high",
+      "courses": [
+        {
+          "slot": "pain",
+          "label": "Pain",
+          "allergens": [1],
+          "flags": ["label-rouge"]
+        },
+        {
+          "slot": "entree",
+          "label": "Potage de légumes",
+          "allergens": [7, 9],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "plat",
+          "label": "Lasagnes bolognaise",
+          "allergens": [1, 7, 9, 12, 13],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "laitage",
+          "label": "Fromage",
+          "allergens": [7],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "dessert",
+          "label": "Salade de fruits exotiques",
+          "allergens": [],
+          "flags": []
+        },
+        {
+          "slot": "gouter",
+          "label": "Goûter",
+          "allergens": [1, 3, 7, 8],
+          "flags": []
+        }
+      ]
+    },
+    {
+      "date": "2027-03-25",
+      "kind": "school",
+      "confidence": "high",
+      "courses": [
+        {
+          "slot": "pain",
+          "label": "Pain",
+          "allergens": [1],
+          "flags": ["label-rouge"]
+        },
+        {
+          "slot": "entree",
+          "label": "Coleslaw",
+          "allergens": [3, 7, 9, 10],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "plat",
+          "label": "Rôti d'épaule d'agneau",
+          "allergens": [9, 12],
+          "flags": []
+        },
+        {
+          "slot": "accompagnement",
+          "label": "Purée de Brocolis",
+          "allergens": [1, 7],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "laitage",
+          "label": "Yaourt aromatisé",
+          "allergens": [7],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "dessert",
+          "label": "Muffin aux pépites de chocolat",
+          "allergens": [1, 3, 7, 8],
+          "flags": []
+        },
+        {
+          "slot": "gouter",
+          "label": "Boudoir + Fruit de saison",
+          "allergens": [1, 3, 7, 8],
+          "flags": []
+        }
+      ]
+    },
+    {
+      "date": "2027-03-26",
+      "kind": "school",
+      "confidence": "high",
+      "courses": [
+        {
+          "slot": "pain",
+          "label": "Pain",
+          "allergens": [1],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "entree",
+          "label": "Salade de haricots verts",
+          "allergens": [10, 12],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "plat",
+          "label": "Paëlla de la mer",
+          "allergens": [1, 2, 4, 14],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "dessert",
+          "label": "Fruit de saison",
+          "allergens": [],
+          "flags": ["bio"]
+        },
+        {
+          "slot": "gouter",
+          "label": "Pain + Pâte à tartiner",
+          "allergens": [1, 3, 7, 8],
+          "flags": []
+        }
+      ]
+    }
+  ]
+}
