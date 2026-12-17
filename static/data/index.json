@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T13:04:59Z",
+  "generatedAt": "2026-12-17T10:59:23Z",
   "months": [
     {
       "month": "2026-08",
@@ -43,8 +43,8 @@
     },
     {
       "month": "2027-01",
-      "contentHash": "f97b47324906d780c18ed495cde9ec192cb6ffa77fc1d81698090ce57e260e4a",
-      "updatedAt": "2026-10-23"
+      "contentHash": "0b4a8ae7f87d807568922bf14a45055ade6e672ca8f0c2e6247eda98b04fef22",
+      "updatedAt": "2026-12-15"
     },
     {
       "month": "2027-02",
